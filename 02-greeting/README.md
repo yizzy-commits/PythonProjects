@@ -1,6 +1,6 @@
 <h1>greeting</h1>
 
-For this script we will have Python ask our name and then give a greeting. 
+For this script we will have Python ask our name and age and then give a greeting. 
 
 <h2>Variable and String/f-string</h2>
 
