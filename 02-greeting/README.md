@@ -92,5 +92,30 @@ Now we can see it asks for a number again when we don't respond with an integer.
 
 <img width="697" height="225" alt="image" src="https://github.com/user-attachments/assets/4a9cb02e-1ca0-4c14-8b4e-e079c10f1f40" />
 
+<h2>Continue and If</h2>
+
+Now what if the user enters a fake age? Our current program would accept a negative age or absurd age. So we will add an if statement. If they put an age that is below 0 and above 120 then a message will say "Tell me your actual age" then prompt then again for a number. The continue statement is doing the heavy lifting as we can keep our while True loop and have it go back to the top until a valid age is sent.
+
+```python
+name = input("What's your name? ")
+
+while True:
+    try:
+        age = int(input("What's your age? "))
+        if age < 0 or age > 120:
+            print(f"Tell me your actual age")
+            continue
+        break
+    except ValueError:
+        print("That's not a number. Try again with digits, like 67")
+
+print(f"Hey, {name}. Next year you'll be {age +1}. Welcome to the dark side of the keyboard.")
+```
+
+<img width="705" height="222" alt="image" src="https://github.com/user-attachments/assets/0d24cd61-9918-43b0-bb98-a84dcc9fa4e4" />
+
+
+
+
 
 <b>Sick!</b>
