@@ -7,4 +7,4 @@ Documenting my journey learning Python for cybersecurity.
 | # | Project | What I learned |
 |---|---------|----------------|
 | 01 | [Hello World](01-hello-world/) | print(), running scripts |
-| 02 | [Greeting](02-greeting/) | input(), variables, f-strings |
+| 02 | [Greeting](02-greeting/) | input(), variables, f-strings, int(), try/except, while loops, break/continue, input validation |
